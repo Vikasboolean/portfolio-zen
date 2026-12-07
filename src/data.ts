@@ -9,7 +9,7 @@ export const PROJECTS: Project[] = [
     category: 'realtime',
     description: 'Ultra-low latency watch-party app designed for seamless multi-user synchronization.',
     detailedDescription: 'An advanced, real-time multimedia watch-party platform engineered to bring people together over synchronized video and audio. Built with custom WebRTC peer connections and real-time WebSocket state distribution to guarantee frame-perfect synchronization across unlimited clients. Includes integrated canvas co-drawing, spatial audio, and high-fidelity chat pipelines.',
-    imageUrl: 'https://lh3.googleusercontent.com/aida-public/AB6AXuALn_40PlWnCVPuBHo-bf81-rJsgBCfmtvZ4Du27ad8EssfXj3dATNkFDHUIVqJaU6XWWBNfK9r1cWhWyr8vFWD1XXkFwnVwzdC6SxWalRW_9ua96T2Qhwhp3G1UrE1xOA9MNxTqGHaXWejBWWTayanTFt_pyNTlsI0HjgQ_hZbcGIBY81MmgettmGPDHbi520CyPUn8CTswMKVpJdMXlpK6Isn-y77XU8CwsehUUkv_qYkC8ubFmuX',
+    imageUrl: '/images/reel-room.png',
     techStack: ['React.js', 'TypeScript', 'WebRTC', 'Socket.io', 'Node.js', 'Express', 'Tailwind CSS', 'HTML5 Canvas'],
     challenges: 'Achieving tight synchronization under unstable network connections where packet loss can drift video playback, causing a disjointed watch-party experience.',
     solutions: 'Implemented a custom delta-time playback coordinator that checks server-authoritative timestamps, performing micro-skips and dynamic playback-rate adjustments instead of jarring player pauses.',
@@ -27,7 +27,7 @@ export const PROJECTS: Project[] = [
     category: 'multimedia',
     description: 'Simultaneous streaming dashboard featuring dynamic layouts and custom resource recycling.',
     detailedDescription: 'A professional monitoring and streaming dashboard that allows creators, broadcasters, and power-users to monitor, view, and interact with multiple live streams simultaneously. Supports custom grid ratios, volume mapping, canvas picture-in-picture, and persistent channel grouping configurations.',
-    imageUrl: 'https://lh3.googleusercontent.com/aida-public/AB6AXuC8itfqUDRCTPGAW1SKPN7ZzNFdtOYzrNexpqDQXioEMsoduSTNtzbof_5YSxxgCe92kxDpfMfm5qKdH6aSU_j6-S-2aqA3w6azL3e9igZcmYQScr6hpxUs9Cr4w_nBm6WzhIQxyBGFz3xDzBlN883wmqulfISnGFBYtoYM2T34UHnCXHfHeSsR-OdzKrUGW2iw3Dt3S-DGTCrive_adAP5qJeX8Z4N19f_c5yK1SQTfdM8CqlGBso5',
+    imageUrl: '/images/multi-stream.png',
     techStack: ['React.js', 'Tailwind CSS', 'HLS.js', 'HTML5 Video API', 'Web Audio API', 'IndexedDB'],
     challenges: 'Rendering multiple 1080p live streams simultaneously can quickly saturate CPU and GPU resources, leading to browser frame drops and tab crashes.',
     solutions: 'Developed a dynamic resource recycler that unloads off-screen stream players, downgrades hidden streams to audio-only, and reuses underlying HTML5 video elements.',
@@ -45,7 +45,7 @@ export const PROJECTS: Project[] = [
     category: 'web',
     description: 'Real-time communication app built with custom responsive state managers and durable offline syncing.',
     detailedDescription: 'An enterprise-grade messaging client designed for instant collaboration, team channels, and direct threads. Employs a custom reactive event broker and client-side message state syncing with high-performance virtual scrolling to support lists of over 100,000 active messages with zero frame drop.',
-    imageUrl: 'https://lh3.googleusercontent.com/aida-public/AB6AXuAlsMuWY3f9YLPz8JJHZYUp2fKwSPzYtTZTaEHCjF_Pkpcrlv89BwpaY8oye2A6LEizIenUq5DbvuAi6zkDCY7q7ygFQm18GA2QaFzaGJZx4bFE0IYlS7DekSa7PuFL82Z6mTAXP8UgE_nimUm3HYFB0EvaZHQomVzAfzZFF8X6Dd4oS3C2sYFmS7apf9Cqqg_n39cEiOYwIIKMAmxf3aDwGSgi6vKwb0QuJsEHt_r0KDT17XbFVPv8',
+    imageUrl: '/images/chat-box.png',
     techStack: ['React.js', 'TypeScript', 'Node.js', 'GraphQL', 'Tailwind CSS', 'PouchDB / CouchDB', 'motion'],
     challenges: 'Ensuring instant chat UI responsiveness and background sync recovery when a client goes offline and then re-establishes a network connection.',
     solutions: 'Configured an offline-first state machine with an optimistic updates transaction log. Conflicts are automatically resolved on recovery using deterministic vector clocks.',
@@ -150,7 +150,7 @@ export const SKILLS: string[] = [
 ];
 
 export const HERO_IMAGES: string[] = [
-  'https://lh3.googleusercontent.com/aida-public/AB6AXuCjlgw48lB48f3jebN0NUgmIAVAXH7iHaH31IKe2UkkF6idlk363cKUA2KXNY_kcrLh_mcAJiXABJ8gGSx11QIyw21UguLbHtJkFuKXestLASfHRFfoq_bSJ_pAOwyz1VjPwAd0HEkIjQWgkjOFVVew-NLUNperXVUFAi87CxLEWb0E5MbSVMlb23N3Qry8lNj0LAsnWINUomTBZDUUbohyJTEagwStKd3hBSqq-l3SCBakPPTHWZDN',
+  '/images/hero-workspace.png',
   PROJECTS[0].imageUrl,
   PROJECTS[1].imageUrl,
 ];
